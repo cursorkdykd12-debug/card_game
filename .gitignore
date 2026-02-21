@@ -3,3 +3,6 @@ dist
 .env
 .env.local
 *.log
+
+# 빌드 시 자동 생성
+src/supabase/supabase-config.js

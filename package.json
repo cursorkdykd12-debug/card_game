@@ -4,7 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "generate:config": "node scripts/generate-supabase-config.js",
+    "predev": "npm run generate:config",
     "dev": "vite",
+    "prebuild": "npm run generate:config",
     "build": "vite build",
     "preview": "vite preview"
   },
